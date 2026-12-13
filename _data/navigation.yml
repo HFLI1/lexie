@@ -7,17 +7,11 @@ main:
   - title: "Research"
     url: /research/
 
-  - title: "Work Experience"
-    url: /work-experience/
+  - title: "Experience"
+    url: /experience/
 
-  - title: "Courses"
-    url: /courses/
+  - title: "CV"
+    url: /cv/
 
-  - title: "Conferences"
-    url: /conferences/
-
-  - title: "Grants & Awards"
-    url: /grants-awards/
-
-  - title: "Services"
-    url: /services/
+  - title: "Contact"
+    url: /contact/

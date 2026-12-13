@@ -8,11 +8,13 @@
 
 # Basic Site Settings
 locale                   : "en-US"
+timezone                 : "America/New_York"
 site_theme               : "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Haofei Li | Ph.D. Candidate"
 title_separator          : "-"
 name                     : &name "Haofei Li"
-description              : &description "Academic portfolio of Haofei (Lexie) Li, a Ph.D. candidate in Workforce Development and Education at The Ohio State University."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Haofei Li studies education policy, career pathways, and workforce development. Seeking postdoctoral, faculty, research analyst, and data analyst roles beginning May 2027."
+last_updated             : "2026-12-12"
 url                      : https://HFLI1.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "/lexie" # the subpath of your site, e.g. "/blog"
@@ -26,7 +28,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Haofei Li | Lexie"
   pronouns         : "she/her"  
-  bio              : "Ph.D. candidate in Workforce Development and Education at The Ohio State University<br>Graduate Minor in Statistics at The Ohio State University"
+  bio              : "Ph.D. candidate in Workforce Development and Education at The Ohio State University<br>Graduate Minor in Statistics and Data Analytics"
   location         : "Columbus, OH"
   employer         : "The Ohio State University"
   linkedin         : "haofei-li-8b6127193"
@@ -74,7 +76,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -98,6 +100,17 @@ include:
   - _pages
   - files
 exclude:
+  - _posts
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/terms.md
+  - _pages/year-archive.html
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -154,16 +167,16 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
