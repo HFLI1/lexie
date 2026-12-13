@@ -8,8 +8,6 @@ author_profile: true
 
 <p class="portfolio-role">Ph.D. Candidate · Education Policy &amp; Workforce Development; Statistics and Data Analytics (Graduate Minor)</p>
 
-<p class="portfolio-statement">I study how education systems expand equitable access to career pathways.</p>
-
 <p class="portfolio-availability"><strong>Seeking:</strong> Postdoctoral Fellow, Assistant Professor, Research Analyst, and Data Analyst roles <span aria-hidden="true">·</span> <strong>Available:</strong> May 2027</p>
 
 <nav class="page-actions" aria-label="Portfolio actions">
